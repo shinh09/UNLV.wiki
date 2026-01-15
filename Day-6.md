@@ -1,18 +1,16 @@
 # DAY5 – IMU 동작 인식 알고리즘 성능 비교 실험
-
-## 1. 실습 목적
-본 실습의 목적은 IMU 센서로부터 수집한 **저속 동작 데이터**를 기반으로  
+## In today class
+오늘 실습은 IMU 센서로부터 수집한 **저속 동작 데이터**를 기반으로  
 서로 다른 **5가지 분류 알고리즘**을 적용하고,  
-각 모델의 **분류 성능과 특성 차이**를 비교·분석하는 것이다.
+각 모델의 **분류 성능과 특성 차이**를 비교·분석했다. 
+<img width="622" height="587" alt="image" src="https://github.com/user-attachments/assets/02336bd6-d06e-4bba-ba61-d98b2bb252d8" />
 
-평가 대상 알고리즘은 다음과 같다.
+## 1. 평가 대상 알고리즘 
 - Decision Tree (DT)
 - MLP
 - MLP-BP
 - Random Forest (RF)
 - SVM (RBF Kernel)
-
-모든 모델은 동일한 데이터 분할과 특징(feature) 조건에서 평가하였다.
 
 ---
 
