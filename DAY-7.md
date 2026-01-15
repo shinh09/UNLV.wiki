@@ -5,6 +5,8 @@
 오늘 수업에서는 **Embedded ML에서 센서 데이터를 어떻게 수집하고 분석하는지**를 실습 중심으로 다루었다.  
 IMU 센서와 마이크를 사용하여 데이터를 직접 수집하고,  
 **전처리 → 특징 추출 → ML 활용**으로 이어지는 전체 흐름을 경험했다.
+<img width="624" height="445" alt="image" src="https://github.com/user-attachments/assets/2d8be345-f38d-4579-99ba-05440898ef3c" />
+
 
 ---
 
